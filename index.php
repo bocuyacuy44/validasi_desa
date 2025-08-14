@@ -6,7 +6,7 @@ function loadHeader() {
         <div class="container">
             <a class="navbar-brand d-flex align-items-center" href="#">
                 <img src="assets/img/logo.png" alt="Logo Desa" class="me-2" style="height:40px;">
-                <span class="fw-bold">Desa <br> Sindangsuka</span>
+                <span class="fw-bold">Desa <br> Ciseke</span>
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
@@ -44,8 +44,8 @@ function loadHeader() {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Desa Sindangsuka - Website Resmi</title>
-    <meta name="description" content="Website resmi Desa Sindangsuka - Harmoni Alam, Teknologi, dan Kesejahteraan Masyarakat">
+    <title>Desa Ciseke - Website Resmi</title>
+    <meta name="description" content="Website resmi Desa Ciseke - Harmoni Alam, Teknologi, dan Kesejahteraan Masyarakat">
     <link rel="icon" href="assets/img/favicon.ico" type="image/x-icon">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
@@ -296,7 +296,7 @@ function loadHeader() {
     <!-- Hero Section -->
     <section id="beranda" class="hero-section">
         <div class="container hero-content">
-            <h1 class="mb-4" data-aos="fade-up">Desa Sindangsuka</h1>
+            <h1 class="mb-4" data-aos="fade-up">Desa Ciseke</h1>
             <p class="lead mb-5" data-aos="fade-up" data-aos-delay="100">
                 Membangun Masa Depan Desa yang Modern, Mandiri, dan Berkelanjutan
             </p>
@@ -314,7 +314,7 @@ function loadHeader() {
             <div class="row align-items-center">
                 <div class="col-lg-6" data-aos="fade-right">
                     <h2 class="section-title">Tentang Desa Kami</h2>
-                    <p class="lead mb-4">Desa Sindangsuka adalah desa yang berkomitmen untuk memadukan kearifan lokal dengan kemajuan teknologi modern.</p>
+                    <p class="lead mb-4">Desa Ciseke adalah desa yang berkomitmen untuk memadukan kearifan lokal dengan kemajuan teknologi modern.</p>
                     <div class="mb-4">
                         <h5><i class="bi bi-clock-history text-primary me-2"></i>Sejarah</h5>
                         <p>Berdiri sejak 1950, desa kami telah bertransformasi dari desa agraris tradisional menjadi desa modern yang tetap menjaga nilai-nilai budaya.</p>
@@ -438,7 +438,7 @@ function loadHeader() {
         <div class="row g-4">
             <!-- Column 1: About -->
             <div class="col-lg-3">
-                <h4 class="mb-4">Desa Sindangsuka</h4>
+                <h4 class="mb-4">Desa Ciseke</h4>
                 <p class="mb-4">Membangun desa yang modern, mandiri, dan berkelanjutan melalui inovasi teknologi dan pemberdayaan masyarakat.</p>
                 <div class="social-links">
                     <a href="#"><i class="bi bi-facebook"></i></a>
@@ -494,7 +494,7 @@ function loadHeader() {
         
         <div class="row">
             <div class="col-md-6 text-center text-md-start">
-                <p class="mb-0">&copy; <?= date('Y') ?> Desa Sindangsuka. All rights reserved.</p>
+                <p class="mb-0">&copy; <?= date('Y') ?> Desa Ciseke. All rights reserved.</p>
             </div>
             <!-- <div class="col-md-6 text-center text-md-end">
                 <p class="mb-0">Developed by @<?= htmlspecialchars($currentUser) ?></p>
